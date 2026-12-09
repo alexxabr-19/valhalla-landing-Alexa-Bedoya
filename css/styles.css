@@ -237,3 +237,19 @@ details {
 h5 {
     margin-top: 8px;
 }
+
+
+/* Footer */
+footer{
+    background-color: var(--color-footer);
+}
+.footer{
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-item{
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
