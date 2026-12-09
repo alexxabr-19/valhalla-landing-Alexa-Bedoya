@@ -30,7 +30,7 @@
 
 2. Utilicé flex en todos los casos en los que necesitaba acomodar elementos. La verdad lo usé por comodidad y porque lo entiendo mejor.
 
-3. Utilicé <span> en el <h1> para poder asignarle el color color diferente al texto.
+3. Utilicé "<span>" en el "<h1>" para poder asignarle el color color diferente al texto.
 
 ## Decisiones técnicas
 Sinceramente no pude realizar el plus D:, quería utilizar bootstrap ya que me encanta su división de columnas y ya tengo aprendidas algunas de sus clases. 
