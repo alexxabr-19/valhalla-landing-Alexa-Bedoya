@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 :root {
-    /* Colores */
+    /*Colores*/
     --color-bg: #0D121C;
     --color-surface: #1C2333;
     --color-footer: #1E293B;
@@ -11,10 +11,10 @@
     --color-on-accent: #0D121C;
     --color-error: #FF6B6B;
 
-    /* Tipografía */
+    /*Tipografía*/
     --font-primary: 'Inter', sans-serif;
 
-    /* Bordes */
+    /*Bordes*/
     --radius-pill: 999px;
     --radius-card: 24px;
 }
@@ -31,7 +31,9 @@ body {
 .container {
     margin-left: 20px;
     margin-right: 20px;
-    margin-top: 10px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+
 }
 
 a {
@@ -161,17 +163,77 @@ input {
     gap: 32px;
     align-items: center;
 }
-.items{
+
+.items {
     display: flex;
     justify-content: space-between;
 }
 
-hr{
+hr {
     margin-top: 10px;
     margin-bottom: 10px;
 
 }
 
-details{
+details {
     color: var(--color-text);
+}
+
+
+/*Sección testimonios*/
+.contenido-testimonios {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-bottom: 30px;
+    margin-top: 10px;
+
+}
+
+.flechas {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.tarjetas {
+    display: flex;
+    justify-content: space-between;
+    gap: 5px;
+}
+
+.img {
+    display: block;
+    width: 100%;
+    max-width: 50px;
+    height: auto;
+    border-radius: var(--radius-pill);
+
+}
+
+.card1 {
+    background-color: var(--color-accent);
+    border-radius: var(--radius-card);
+}
+
+.card2,
+.card3 {
+    background-color: var(--color-surface);
+    border-radius: var(--radius-card);
+}
+
+.card-titulo {
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.cargo {
+    margin-top: 0px;
+    color: var(--color-muted);
+    font-size: 12px;
+}
+
+h5 {
+    margin-top: 8px;
 }
