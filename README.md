@@ -18,7 +18,7 @@
 ![Página en móvil](./assets/img/móvil.png)
 
 - Desktop
-![Página en móvil](./assets/img/móvil.png)
+![Página en móvil](./assets/img/desktop.png)
 
 - Validador WEC
 ![Validador WEC D:](./assets/img/validador.png)
