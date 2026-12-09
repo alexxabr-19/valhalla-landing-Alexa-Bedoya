@@ -28,16 +28,17 @@ body {
     background-color: var(--color-bg);
 }
 
-.container{
+.container {
     margin-left: 20px;
     margin-right: 20px;
+    margin-top: 10px;
 }
 
-a{
+a {
     text-decoration: none;
     font-size: 10px;
     font-family: var(--font-primary);
-      color: var(--color-accent);
+    color: var(--color-accent);
 }
 
 
@@ -54,6 +55,7 @@ a{
     display: flex;
     gap: 24px;
 }
+
 .items-nav .active {
     font-style: italic;
     text-decoration: underline;
@@ -61,39 +63,59 @@ a{
 
 
 /*Contenido principal*/
-main{
+main {
     margin-top: 20px;
     text-align: center;
 }
 
-.acento{
+.acento {
     color: var(--color-accent);
 }
 
-.blanco{
+.blanco {
     color: var(--color-text);
 }
 
-.ptexto1{
+p {
     margin-top: 10px;
+    margin-bottom: 10px;
     color: var(--color-muted);
 }
 
-form{
+form {
     margin-top: 20px;
 }
 
-.btn{
+.btn {
     padding: 5px;
     border: none;
     border-radius: var(--radius-pill);
     background-color: var(--color-accent);
 }
 
-input{
+input {
     border: none;
     padding: 5px;
     border-radius: var(--radius-pill);
     border: 3px solid var(--color-accent);
     background-color: transparent;
+}
+
+/*Sección nosotros*/
+.contenido-nosotros {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    align-items: center;
+}
+
+#personaProgramando {
+    display: block;
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+}
+
+.conoceMas{
+   color: var(--color-on-accent);
 }
