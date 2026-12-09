@@ -1,30 +1,54 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Página web</title>
     <link rel="stylesheet" href="./css/styles.css">
 </head>
+
 <body>
     <!-- Navbar -->
-     <header>
-        <nav class="bg-fondo">
-            <div class="container-fluid encabezado">
+    <header>
+        <nav>
+            <div class="container encabezado">
                 <div>
                     <h4>Valhalla</h4>
                 </div>
                 <div>
                     <ul class="items-nav">
-                        <li class="active" id="home">Inicio</li>
-                        <li id="about">Nosotros</li>
-                        <li id="services">Servicios</li>
-                        <li id="faq">Preguntas</li>
-                        <li id="testimonials">Testimonios</li>
+                        <li class="active"><a href="#inicio">Inicio</a></li>
+                        <li><a href="#about">Nosotros</a></li>
+                        <li><a href="#services">Servicios</a></li>
+                        <li><a href="#faq">Preguntas</a></li>
+                        <li><a href="#testimonials">Testimonios</a></li>
                     </ul>
                 </div>
             </div>
         </nav>
-     </header>
+    </header>
+
+
+    <!--Contenido principal-->
+    <main>
+        <section id="inicio">
+            <div class="container">
+                <h1><span class="acento">Soluciones inteligentes para hacer crecer</span>
+                    <span class="blanco">tu negocio en
+                        línea.</span>
+                </h1>
+
+                <p class="ptexto1">Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                    ayudamos a lanzar software confiable.</p>
+
+                <form action="#">
+                    <input type="email" name="email" id="email" placeholder="example@gmail.com">
+                    <button class="btn">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+    </main>
 </body>
+
 </html>
