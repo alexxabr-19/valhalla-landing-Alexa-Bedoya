@@ -41,7 +41,8 @@ a {
     color: var(--color-accent);
 }
 
-h2, h3 {
+h2,
+h3 {
     color: var(--color-text);
 }
 
@@ -134,20 +135,43 @@ input {
     align-items: center;
 }
 
-.servicios{
+.servicios {
     display: flex;
     flex-direction: column;
     justify-content: center;
 }
 
-.servicios > div {
+.servicios>div {
     text-align: left;
 }
 
-.icono{
+.icono {
     width: 18px;
     height: 18px;
     padding: 5px;
     background-color: var(--color-accent);
     border-radius: var(--radius-pill);
+}
+
+
+/* Sección preguntas*/
+.contenido-preguntas {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    align-items: center;
+}
+.items{
+    display: flex;
+    justify-content: space-between;
+}
+
+hr{
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+}
+
+details{
+    color: var(--color-text);
 }
