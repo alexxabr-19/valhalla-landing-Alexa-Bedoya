@@ -60,3 +60,6 @@ NOMBRE-CARPETA/
 └── README.md
 └── PROMPTS.md
 ```
+
+##IMPORTANTE.
+Como les comentaba, tuve problemas con el responsive. No me fijé que mi sitio se ve muy bien en 250%, en el 100% (página normal) se ve chiquito. De verdad pido disculpas por el responsive. 
