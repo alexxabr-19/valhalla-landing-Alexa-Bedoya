@@ -41,6 +41,10 @@ a {
     color: var(--color-accent);
 }
 
+h2, h3 {
+    color: var(--color-text);
+}
+
 
 /*Navbar*/
 .encabezado {
@@ -80,6 +84,7 @@ p {
     margin-top: 10px;
     margin-bottom: 10px;
     color: var(--color-muted);
+    font-size: 12px;
 }
 
 form {
@@ -116,6 +121,33 @@ input {
     height: auto;
 }
 
-.conoceMas{
-   color: var(--color-on-accent);
+.conoceMas {
+    color: var(--color-on-accent);
+}
+
+
+/*Sección servicios*/
+.contenido-servicios {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    align-items: center;
+}
+
+.servicios{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.servicios > div {
+    text-align: left;
+}
+
+.icono{
+    width: 18px;
+    height: 18px;
+    padding: 5px;
+    background-color: var(--color-accent);
+    border-radius: var(--radius-pill);
 }
