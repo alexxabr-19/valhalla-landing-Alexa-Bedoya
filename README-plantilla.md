@@ -6,8 +6,8 @@
 ## Tecnologías
 
 - HTML5 semántico
-- CSS propio / Bootstrap 5.3
-- Google Fonts: 
+- CSS propio
+- Google Fonts
 
 ## Estructura
 
